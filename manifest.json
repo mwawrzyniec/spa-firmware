@@ -1,13 +1,13 @@
 {
     "name":  "Spa Gateway",
-    "version":  "5.3",
+    "version":  "5.3.0",
     "builds":  [
                    {
                        "chipFamily":  "ESP32-S3",
                        "ota":  {
-                                   "path":  "firmware/spa-gateway-R5.3.ota.bin",
-                                   "md5":  "bef1bf8dff4b0e6b33337d3b435eb9bb",
-                                   "summary":  "Spa System dropdown + Model Check",
+                                   "path":  "firmware/spa-gateway-R5.3.0-debug.ota.bin",
+                                   "md5":  "1405f776985f38a1764ae5fd9a58188b",
+                                   "summary":  "DEBUG - bus sniffer (temporary)",
                                    "release_url":  ""
                                }
                    }
