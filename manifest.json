@@ -1,13 +1,13 @@
 {
     "name": "Spa Gateway",
-    "version": "7.0",
+    "version": "7.1",
     "builds": [
         {
             "chipFamily": "ESP32-S3",
             "ota": {
-                "path": "firmware/spa-gateway-R7.0.ota.bin",
-                "md5": "9d8ba4d481e902c4ad802924b1551b2b",
-                "summary": "Light: Next Color + Fade Mode buttons",
+                "path": "firmware/spa-gateway-R7.1.ota.bin",
+                "md5": "52aac6b1eadafb5e3e768a56a0ef13fa",
+                "summary": "Light: Switch Color + Fade in the Spa Lights row",
                 "release_url": ""
             }
         }
